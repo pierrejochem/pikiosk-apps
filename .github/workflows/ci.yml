@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test (${{ matrix.crate }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        # Each crate has its own Cargo.lock / dependabot entry.
+        crate: [apps/hello, apps/weather, dev/desktop-host]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      # kiosk-kit: DRM/KMS, GBM, libinput, udev. desktop-host: Wayland/X11.
+      - name: Native libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            pkg-config libdrm-dev libgbm-dev libinput-dev libudev-dev \
+            libwayland-dev libxkbcommon-dev
+
+      - name: Build and test
+        working-directory: ${{ matrix.crate }}
+        run: |
+          if [ -f Cargo.lock ]; then locked=--locked; else locked=; fi
+          cargo test $locked
