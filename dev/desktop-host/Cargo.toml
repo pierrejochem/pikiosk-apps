@@ -8,6 +8,6 @@ publish = false
 
 [dependencies]
 anyhow = "1"
-eframe = { version = "0.37", default-features = false, features = ["glow", "x11", "wayland", "default_fonts"] }
-egui = { version = "0.37", default-features = false }
+eframe = { version = "0.38", default-features = false, features = ["glow", "x11", "wayland", "default_fonts"] }
+egui = { version = "0.38", default-features = false }
 kiosk-kit = { git = "https://github.com/pierrejochem/pikiosk", branch = "master" }
