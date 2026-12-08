@@ -2,13 +2,13 @@
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.0",
-    "version": 48,
-    "expires": "2027-03-07T13:48:34.518285616Z",
+    "version": 49,
+    "expires": "2027-03-08T14:41:41.959603827Z",
     "targets": {
-      "de.jochem.weather-1.0.0.kpkg": {
-        "length": 2324106,
+      "de.jochem.hello-1.0.0.kpkg": {
+        "length": 1405051,
         "hashes": {
-          "sha256": "7003874208051f0043d96f1c3b75013e09935d5bc875c8017679f0f38691a29c"
+          "sha256": "06263bc47f0b4645e3967416eac83039013ecfcde69c97f788c35db256ba8618"
         }
       },
       "catalog.json": {
@@ -17,10 +17,10 @@
           "sha256": "e0b182979528d4539e0264e761ea1c4f81422336ffc791514a5d592a4289669c"
         }
       },
-      "de.jochem.hello-1.0.0.kpkg": {
-        "length": 1405051,
+      "de.jochem.weather-1.0.0.kpkg": {
+        "length": 2324106,
         "hashes": {
-          "sha256": "06263bc47f0b4645e3967416eac83039013ecfcde69c97f788c35db256ba8618"
+          "sha256": "7003874208051f0043d96f1c3b75013e09935d5bc875c8017679f0f38691a29c"
         }
       }
     },
@@ -32,7 +32,7 @@
   "signatures": [
     {
       "keyid": "e687b6667f1a6ab2948e913c602e9cfc1d307f0e58168e58e24aed9f47bfc440",
-      "sig": "aff3f043b5035cec5f55f38bf086376dcf86e5f07e2fc824cd2e8e15bb343c6e62c8452fbe3e1c8e1560e86000d203a0718e5258f933af054530e006cf02030a"
+      "sig": "ce88f44f9dfad77137ab35d2f349284e5fd835647c12d449d0c5c0ac0259aedb9ff1a244969f6e230723fefbd748b27052565b32690ac90246e3d9163e680f0f"
     }
   ]
 }
