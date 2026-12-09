@@ -2,8 +2,8 @@
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.0",
-    "version": 49,
-    "expires": "2027-03-08T14:41:42.010171956Z",
+    "version": 50,
+    "expires": "2027-03-09T17:01:44.422033389Z",
     "targets": {
       "de.jochem.weather-1.0.0.kpkg": {
         "length": 2324106,
@@ -32,7 +32,7 @@
   "signatures": [
     {
       "keyid": "e687b6667f1a6ab2948e913c602e9cfc1d307f0e58168e58e24aed9f47bfc440",
-      "sig": "56439beb5fdcc744c3439709d0dd183e01373a3dcf5709e6021556163fa8ea7e6e41de463a33fb4d951a287ef4e5c3fb0031a40edd6a05d9b1e8fb04197ae203"
+      "sig": "ddc1748db45c65c4444a38792d28d1b69f21625799940e7c8373a7c40862d1dbe622dc0468f85ff63bdcbcccc69498ea0f2e68887425191977c1e0638afef30f"
     }
   ]
 }
