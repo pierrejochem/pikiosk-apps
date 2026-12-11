@@ -2,15 +2,9 @@
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.0",
-    "version": 51,
-    "expires": "2027-03-10T18:33:46.249002839Z",
+    "version": 52,
+    "expires": "2027-03-11T19:51:04.534998903Z",
     "targets": {
-      "de.jochem.hello-1.0.0.kpkg": {
-        "length": 1405051,
-        "hashes": {
-          "sha256": "06263bc47f0b4645e3967416eac83039013ecfcde69c97f788c35db256ba8618"
-        }
-      },
       "catalog.json": {
         "length": 627,
         "hashes": {
@@ -22,6 +16,12 @@
         "hashes": {
           "sha256": "7003874208051f0043d96f1c3b75013e09935d5bc875c8017679f0f38691a29c"
         }
+      },
+      "de.jochem.hello-1.0.0.kpkg": {
+        "length": 1405051,
+        "hashes": {
+          "sha256": "06263bc47f0b4645e3967416eac83039013ecfcde69c97f788c35db256ba8618"
+        }
       }
     },
     "delegations": {
@@ -32,7 +32,7 @@
   "signatures": [
     {
       "keyid": "e687b6667f1a6ab2948e913c602e9cfc1d307f0e58168e58e24aed9f47bfc440",
-      "sig": "8fceed5d7c5ff074d746578b58902a44eaf45e7227cbc11041f55274bc3799df2caacc454a9d847556c00b15e9e9a956ad06fd6f81704f0c1589f95837006202"
+      "sig": "e2298e91b16c1c0e54d50fa329e6cd74ea6cb4957469d5f36d9bc74b4f5b9b87713b69863e56800da4b8b879420f0a61abfcf26e1d0464571636165d69c16405"
     }
   ]
 }
