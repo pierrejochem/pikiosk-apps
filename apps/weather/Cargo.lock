@@ -1401,7 +1401,7 @@ checksum = "e2db585e1d738fc771bf08a151420d3ed193d9d895a36df7f6f8a9456b911ddc"
 [[package]]
 name = "kiosk-kit"
 version = "0.4.0"
-source = "git+https://github.com/pierrejochem/pikiosk?branch=master#40550668e6ff983c50ae846a320ae7172c9b2f74"
+source = "git+https://github.com/pierrejochem/pikiosk?branch=master#3925b43564768cab1898f447cf0ad86ecb4ac842"
 dependencies = [
  "anyhow",
  "drm",
