@@ -2,8 +2,8 @@
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.0",
-    "version": 69,
-    "expires": "2027-03-28T11:51:54.479753450Z",
+    "version": 70,
+    "expires": "2027-03-29T11:18:44.019944733Z",
     "targets": {
       "de.jochem.hello-1.0.0.kpkg": {
         "length": 1405051,
@@ -32,7 +32,7 @@
   "signatures": [
     {
       "keyid": "e687b6667f1a6ab2948e913c602e9cfc1d307f0e58168e58e24aed9f47bfc440",
-      "sig": "88f1b53d0e004640a0eaff01fab07cb825469894ef64f252423e7e034d721a8cc0020c4b31588b8430d6d742c9a4a156bfa53761f3ef34629cf264030e38ad0d"
+      "sig": "b13e0061d06afd47ddc35da5f7c153d57136c60513e75c4175c5976becbc7a80bdc826b239c9756ca04b279e09798b6a402a64ee759451bfbe417b491d2f3e05"
     }
   ]
 }
